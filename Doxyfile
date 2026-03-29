@@ -1,0 +1,5 @@
+PROJECT_NAME           = "Parcial 2"
+OUTPUT_DIRECTORY       = docs
+INPUT                  = include src
+RECURSIVE              = YES
+GENERATE_HTML          = YES
